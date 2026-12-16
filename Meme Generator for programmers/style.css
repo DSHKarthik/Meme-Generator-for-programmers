@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Hackathon Meme Generator - Custom Cyberpunk Theme & Canvas Styles
+   ========================================================================== */
+
+/* Custom Scrollbar for Hacker Aesthetic */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070a13;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2d4a;
+  border-radius: 4px;
+  border: 1px solid rgba(0, 255, 136, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #00ff88;
+  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+/* Cyber Slider (Range Input) */
+.cyber-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #131b2e;
+  border-radius: 3px;
+  border: 1px solid #1f2d4a;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.cyber-slider:hover {
+  border-color: #00ff88;
+}
+
+.cyber-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #00ff88;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ff88;
+  border: 2px solid #070a13;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cyber-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 16px #00ff88, 0 0 4px #fff;
+}
+
+.cyber-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  background: #00ff88;
+  cursor: pointer;
+  box-shadow: 0 0 10px #00ff88;
+  border: 2px solid #070a13;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.cyber-slider::-moz-range-thumb:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 16px #00ff88, 0 0 4px #fff;
+}
+
+/* Custom Color Input Styling */
+input[type="color"] {
+  -webkit-appearance: none;
+  border: none;
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: 1px solid #1f2d4a;
+  border-radius: 6px;
+}
+
+input[type="color"]::-moz-color-swatch {
+  border: 1px solid #1f2d4a;
+  border-radius: 6px;
+}
+
+/* Active Template Highlight Border */
+.template-btn.active {
+  border-color: #00ff88 !important;
+  box-shadow: 0 0 12px rgba(0, 255, 136, 0.4) !important;
+}
+
+/* Subtle Canvas Background Pattern */
+#canvasContainer {
+  background-image: 
+    radial-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    radial-gradient(rgba(0, 255, 136, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Canvas Drop Shadow */
+#memeCanvas {
+  box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 229, 255, 0.1);
+  max-height: 70vh;
+}
+
+/* Toast Active Class */
+#toast.show {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Scanline Overlay (Optional retro accent) */
+.scanlines {
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%, 
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.03),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.03)
+  );
+  background-size: 100% 4px, 6px 100%;
+  pointer-events: none;
+}
